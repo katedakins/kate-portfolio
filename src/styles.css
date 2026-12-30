@@ -1,0 +1,296 @@
+:root {
+  font-family: 'DM Sans Variable', system-ui, sans-serif;
+  color: #fbf9ff;
+  background: #100720;
+  --accent: #e4a1ff;
+  --rule: #ae6ace92;
+  --width: min(91%, 1280px);
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 36% 25% at 100% 1%, #592470, transparent 97%),
+    radial-gradient(ellipse 24% 19% at 0 22%, #512568, transparent 99%),
+    radial-gradient(ellipse 48% 43% at 10% 100%, #3110406b, transparent),
+    linear-gradient(145deg, #190b2e, #10051f 48%, #0d041e);
+}
+ul, ol { padding: 0; list-style: none; }
+button, a { color: inherit; font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid #f6cdff; outline-offset: 5px; }
+::selection { background: #e4baff; color: #210733; }
+
+/* Introduction */
+.hero {
+  position: relative;
+  isolation: isolate;
+  text-align: center;
+  padding: clamp(4rem, 5.3vw, 6rem) 1rem clamp(4rem, 5.5vw, 6rem);
+}
+.hero::before, .hero::after {
+  content: '';
+  position: absolute;
+  width: clamp(65px, 10vw, 160px);
+  height: 24%;
+  background: radial-gradient(circle, #deaaff59 1.6px, transparent 2px) 0 0 / 19px 19px;
+  z-index: -1;
+}
+.hero::before { top: 0; left: 0; }
+.hero::after { right: 0; bottom: 6%; }
+.brackets {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  margin: auto;
+  max-width: 1480px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 4%;
+  pointer-events: none;
+  user-select: none;
+  color: #d490ff42;
+  font: 600 min(15vw, 220px)/1 'DM Sans Variable', sans-serif;
+  letter-spacing: -.11em;
+}
+.brackets span:last-child { margin-right: .13em; }
+.hello, .name { display: block; }
+.hello {
+  font: 400 clamp(2.4rem, 4.4vw, 4rem)/1.1 'Nothing You Could Do', cursive;
+  transform: rotate(-4deg);
+  width: fit-content;
+  margin: 0 auto .13em;
+}
+.name {
+  width: fit-content;
+  margin: auto;
+  font-size: clamp(3.25rem, 9.1vw, 8.35rem);
+  letter-spacing: -.052em;
+  font-weight: 850;
+  line-height: 1.1;
+  background: linear-gradient(105deg, #9791ff 4%, #f09bfa 94%);
+  background-clip: text;
+  color: transparent;
+}
+.role {
+  margin-top: clamp(.8rem, 1.25vw, 1.5rem);
+  font: 400 clamp(.96rem, 1.7vw, 1.45rem)/1.55 'IBM Plex Mono', monospace;
+}
+.role::after {
+  content: '';
+  display: inline-block;
+  height: 1.15em;
+  vertical-align: -.21em;
+  width: 2px;
+  margin-left: .4em;
+  background: var(--accent);
+}
+.intro {
+  margin: clamp(1.25rem, 2vw, 2rem) auto 0;
+  max-width: 34ch;
+  text-wrap: balance;
+  font-size: clamp(1.18rem, 2.1vw, 1.85rem);
+  line-height: 1.3;
+  letter-spacing: -.015em;
+}
+.actions {
+  display: flex;
+  gap: clamp(.7rem, 1.8vw, 1.75rem);
+  justify-content: center;
+  margin-top: clamp(1.75rem, 2.9vw, 2.6rem);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: .64em 1.35em;
+  min-width: 10.4em;
+  gap: .5em;
+  border: 2px solid #f7eeff;
+  border-radius: .78em;
+  font-size: clamp(1rem, 1.65vw, 1.3rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  background: transparent;
+  transition: transform .2s, background-color .2s;
+}
+.button svg { font-size: 1.14em; }
+.primary {
+  background: linear-gradient(110deg, #6150df, #6b53ec);
+  border-color: transparent;
+  background-origin: border-box;
+  box-shadow: inset 0 1px 2px #ffffff40;
+}
+.button:hover { transform: translateY(-2px); background-color: #d79eff23; }
+.primary:hover { filter: brightness(1.08); }
+
+/* Selected work */
+main { width: var(--width); margin-inline: auto; }
+section {
+  border-top: 1px solid var(--rule);
+  padding: clamp(2.6rem, 3.4vw, 3.4rem) 0 clamp(3.25rem, 4.7vw, 4.5rem);
+}
+.eyebrow {
+  font-size: clamp(.85rem, 1.4vw, 1.15rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--accent);
+  letter-spacing: .19em;
+  margin-bottom: .68em;
+}
+h2 {
+  font-size: clamp(2rem, 3.8vw, 3.35rem);
+  line-height: 1.1;
+  letter-spacing: -.036em;
+  font-weight: 820;
+}
+.projects {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1rem, 1.4vw, 1.4rem);
+  margin-top: clamp(1.5rem, 2.3vw, 2.3rem);
+}
+.projects img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .8rem;
+}
+.caption {
+  display: flex;
+  align-items: baseline;
+  gap: min(1vw, 1rem);
+  margin-top: .8rem;
+}
+.number {
+  color: var(--accent);
+  font: italic 600 clamp(1.6rem, 2.85vw, 2.5rem)/1 Georgia, serif;
+}
+.caption h3 { font-size: clamp(1.07rem, 1.72vw, 1.45rem); letter-spacing: -.025em; }
+.caption p, dd {
+  font-size: clamp(.95rem, 1.26vw, 1.1rem);
+  line-height: 1.45;
+  margin-top: .5rem;
+  color: #f1ebf7;
+}
+
+/* Skills */
+.skills {
+  margin-top: clamp(1.7rem, 2.6vw, 2.6rem);
+  display: grid;
+  grid-template-columns: 49% 51%;
+}
+.tools {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 1.7rem;
+  padding-right: 5%;
+}
+.tools li {
+  display: flex;
+  align-items: center;
+  gap: .7em;
+  font-size: clamp(1.1rem, 1.95vw, 1.6rem);
+  font-weight: 700;
+}
+.tools svg { width: 1.7em; height: 1.7em; }
+.zuora {
+  display: grid;
+  place-content: center;
+  font-weight: 950;
+  font-style: italic;
+  font-size: 1.7em;
+  width: 1em;
+  height: 1em;
+}
+dl { border-left: 1px solid var(--rule); padding-left: 10%; }
+dl div + div { margin-top: 1.4rem; }
+dt { font-weight: 800; color: var(--accent); font-size: clamp(1.15rem, 1.95vw, 1.6rem); }
+dd { margin-top: .1em; font-size: clamp(1rem, 1.6vw, 1.28rem); }
+
+/* Printable résumé */
+body:has(dialog[open]) { overflow: hidden; }
+dialog {
+  color: inherit;
+  background: #180c2a;
+  width: min(92%, 44rem);
+  max-height: 88dvh;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid var(--rule);
+  border-radius: 1.2rem;
+  text-align: left;
+  line-height: 1.5;
+}
+dialog::backdrop { background: #080313c9; }
+dialog h2 { margin-right: 1.75rem; }
+dialog h3 { margin-top: 1.2em; color: var(--accent); }
+dialog ul { list-style: disc; padding-left: 1.2rem; }
+dialog li { margin-top: .45rem; }
+dialog .button { margin-top: 1.6rem; font-size: 1rem; }
+.close {
+  position: absolute;
+  top: .65rem;
+  right: .65rem;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 0;
+  font-size: 1.4rem;
+}
+
+@media (max-width: 1040px) {
+  .projects { grid-template-columns: repeat(2, 1fr); gap: 2.35rem 1.6rem; }
+  .projects img { aspect-ratio: 0.92; object-fit: cover; }
+  .caption { gap: .9rem; }
+  .caption h3 { font-size: 1.25rem; }
+  .skills { grid-template-columns: 1fr; gap: 2rem; }
+  .tools { grid-template-columns: repeat(3, 1fr); padding: 0; }
+  dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding: 0; border: 0; }
+  dl div + div { margin: 0; }
+}
+@media (max-width: 740px) {
+  .role span::before { content: '\A'; white-space: pre; }
+  .brackets { align-items: flex-start; padding-top: 6.7rem; padding-inline: 2%; font-size: 12vw; }
+  .name { font-size: 13.3vw; }
+  .hero::before, .hero::after { height: 50px; }
+  .hero::after { bottom: 6px; }
+  .tools { grid-template-columns: repeat(2, 1fr); }
+  dl { grid-template-columns: 1fr; gap: 1.4rem; }
+  .projects { column-gap: 1rem; }
+  .caption { display: block; }
+  .caption h3 { margin-top: .35em; }
+}
+@media (max-width: 560px) {
+  :root { --width: 88%; }
+  .intro { max-width: 30ch; }
+  .button { min-width: 0; flex: 1; padding: .8em .4em; font-size: clamp(.87rem, 4vw, 1rem); }
+  .projects { grid-template-columns: 1fr; gap: 2.6rem; }
+  .projects img { aspect-ratio: .95; }
+  .caption { display: flex; }
+  .caption h3 { margin-top: 0; }
+  .caption p { margin-top: .35rem; font-size: 1rem; }
+  .number { font-size: 1.85rem; }
+  .tools li { font-size: 1rem; gap: .55rem; }
+  h2 { font-size: clamp(1.65rem, 8vw, 2.25rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button, .button:hover { transition: none; transform: none; }
+}
+@media (forced-colors: active) {
+  .name { color: CanvasText; }
+}
+@media print {
+  body:has(dialog[open]) { overflow: visible; }
+  body:has(dialog[open]), :root:has(dialog[open]) { background: white; }
+  body:has(dialog[open]) main, body:has(dialog[open]) .hero > :not(.actions),
+  body:has(dialog[open]) .actions > :not(dialog), .hero::before, .hero::after,
+  dialog button, dialog::backdrop { display: none !important; }
+  .hero, .actions { display: block; padding: 0; margin: 0; }
+  dialog[open] { position: static; margin: 0; color: black; background: white; width: 100%; max-height: none; border: none; padding: 0; }
+  dialog h3 { color: #522372; }
+}
