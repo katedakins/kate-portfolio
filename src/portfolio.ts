@@ -7,7 +7,7 @@ export const profile = {
   employer: 'General Motors',
   intro: 'I build scalable, intuitive web experiences at the intersection of engineering, design, and business.',
   contactUrl: 'https://www.linkedin.com/in/kateakins',
-  resumeUrl: '', // Optional. For a file in public/, use './Kate-Akins.pdf'.
+  resumeUrl: './Katherine-Akins-Resume.pdf',
 }
 
 export const projects = [

@@ -16,7 +16,7 @@ Open the Local URL Vite prints, normally http://localhost:5173. Save a change in
 ## Make it yours
 
 - **Copy and links** — src/portfolio.ts holds the intro, LinkedIn URL, gallery, technology list, expertise and résumé summary. The LinkedIn link opens in the current tab.
-- **Résumé** — View résumé opens a printable draft. Check the content before sharing. To open a finished PDF instead, put Kate-Akins.pdf in public and set resumeUrl to './Kate-Akins.pdf' in src/portfolio.ts.
+- **Résumé** — View résumé opens a pdf from public/Katherine-Akins-Resume.pdf.
 - **Images** — public/work contains four generated illustrations, not actual screenshots, production code or real prices. Swap them for approved assets using the same filenames or edit the image entries. A portrait 4:5 image with a centered subject works well.
 - **Layout** — src/App.tsx contains Introduction, ResumeButton, SelectedWork and Skills. The four work entries are static highlights. Add another object to projects to render another entry.
 - **Styles** — src/styles.css controls colors, spacing, fonts and breakpoints. The gallery uses four columns on desktop, two on tablets and one on phones.
