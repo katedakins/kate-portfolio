@@ -52,17 +52,21 @@ function Introduction() {
 function SelectedWork() {
   return (
     <section className="work" aria-labelledby="work-title">
-      <p className="eyebrow">Selected work</p>
-      <h2 id="work-title">OnStar eCommerce</h2>
+      <h2 id="work-title">Selected Work</h2>
+      <p className="eyebrow">GENERAL MOTORS · ONSTAR ECOMMERCE</p>
       <ol className="projects">
-        {projects.map(({ title, image, description }, i) => (
+        {projects.map(({ title, image, highlights }, i) => (
           <li key={title}>
             <img src={import.meta.env.BASE_URL + 'work/' + image} width="561" height="701" alt="" />
             <div className="caption">
               <span className="number" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
               <div>
                 <h3>{title}</h3>
-                <p>{description}</p>
+                <ul className="project-highlights">
+                  {highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                    ))}
+                </ul>
               </div>
             </div>
           </li>

@@ -1,34 +1,51 @@
 import { SiAngular, SiGraphql, SiReact, SiShopify, SiTypescript } from 'react-icons/si'
+import { TbBrandOpenai, TbBrandGithubCopilot, } from 'react-icons/tb'
 
 export const profile = {
   name: 'Kate Akins',
   title: 'Senior Software Engineer',
   employer: 'General Motors',
-  intro: 'I make it easier for drivers to choose, buy, and manage their OnStar plans.',
+  intro: 'I build scalable, intuitive web experiences at the intersection of engineering, design, and business.',
   contactUrl: 'https://www.linkedin.com/in/kateakins',
   resumeUrl: '', // Optional. For a file in public/, use './Kate-Akins.pdf'.
 }
 
 export const projects = [
   {
-    title: 'Mobile integration',
+    title: 'Mobile Experience',
     image: 'mobile.webp',
-    description: 'Drivers can open the mobile storefront from a GM app without signing in again.',
+    highlights: [
+      'Integrated mobile single sign-on (SSO) across GM applications.',
+      'Developed responsive layouts for mobile and desktop users.',
+      'Enabled seamless transitions between native apps and web experiences.',
+    ]
   },
   {
-    title: 'API integration',
+    title: 'API Integration',
     image: 'checkout.webp',
-    description: 'Mapped pricing and discount data between GM and Zuora at checkout.',
+    highlights: [
+      'Defined API contracts across Shopify, Zuora, and GM services.',
+      'Mapped complex subscription pricing and promotional discounts.',
+      'Validated API requests and responses using Insomnia.',
+    ]
   },
   {
-    title: 'Market expansion',
+    title: 'Global Expansion',
     image: 'markets.webp',
-    description: 'Adapted the U.S. storefront for Canada and Mexico.',
+    highlights: [
+      'Refactored U.S.-specific frontend architecture to support multiple international markets.',
+      'Enabled Canadian and Mexican storefronts through reusable, market-agnostic components.',
+      'Led technical discovery for Middle Eastern checkout, mapping Zuora APIs and defining integration requirements.',
+    ],
   },
   {
-    title: 'Page performance',
+    title: 'Performance & Efficiency',
     image: 'speed.webp',
-    description: 'Helped cut page load time from 9 seconds to 3–4 seconds.',
+    highlights: [
+      'Optimized frontend performance, cutting page load times from 9 seconds to 4 seconds.',
+      'Simplified storefront maintenance through reusable, configurable components.',
+      'Accelerated content updates from two weeks to five minutes.',
+    ],
   },
 ]
 
@@ -39,12 +56,31 @@ export const technologies = [
   { name: 'GraphQL', icon: SiGraphql },
   { name: 'Shopify', icon: SiShopify },
   { name: 'Zuora', icon: null },
+  { name: 'ChatGPT', icon: TbBrandOpenai },
+  { name: 'GitHub Copilot', icon: TbBrandGithubCopilot },
 ]
 
 export const expertise = [
-  { title: 'Front-end development', detail: 'Responsive layouts and reusable components' },
-  { title: 'Subscription commerce', detail: 'Plan selection, checkout, and renewals' },
-  { title: 'Technical leadership', detail: 'API requirements, design reviews, and mentoring' },
+  {
+    title: 'Frontend Development',
+    detail:
+      'Responsive design, reusable components, and scalable application architecture',
+  },
+  {
+    title: 'API Integration & eCommerce',
+    detail:
+      'REST, GraphQL, subscription management, and payment workflows',
+  },
+  {
+    title: 'Technical Leadership',
+    detail:
+      'Solution design, technical documentation, cross-functional collaboration, and mentoring',
+  },
+  {
+    title: 'AI-Assisted Development',
+    detail:
+      'AI-assisted coding, prompt engineering, debugging, technical research, and documentation',
+  },
 ]
 
 export const resume = {
